@@ -8,10 +8,8 @@
 
 ## Improvements
 
-- [ ] More code restructuring to expose transcoding parameters for user modification
+- [x] More code restructuring to expose transcoding parameters for user modification
 
-- [ ] Subfolders for image sequences
-
-- [ ] Gif transparency support
+- [x] Subfolders for image sequences
 
 - [ ] Visual transcoding progress bar
