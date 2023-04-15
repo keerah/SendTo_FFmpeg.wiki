@@ -4,4 +4,4 @@ If somehow the installation script didn't work for you, or you do not wish to us
 
 2. Now you may want to rename these shortcuts to get rid of `Shortcut` in the names or to whatever you want, but do not change the **.lnk** extension.
 
-3. Then you will have to clear the `Start In` field in each shortcut by right clicking one after another and selecting `Properties` menu. This is required to let the scripts save output files next to your sources. Along with it you can also change the icon of the shortcuts (`Change Icon` button in the same `Properties` window), these icons will be displayed in the `Send To` menu.
+3. If you use SendTo version prior 3.3 then you will have to clear the `Start In` field in each shortcut by right clicking one after another and selecting `Properties` menu. This is required to let the scripts save output files next to your sources. Along with it you can also change the icon of the shortcuts (`Change Icon` button in the same `Properties` window), these icons will be displayed in the `Send To` menu.
